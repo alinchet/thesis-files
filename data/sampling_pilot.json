@@ -1,0 +1,43 @@
+{
+  "A": {
+    "c": [
+      0.3,
+      3.0
+    ],
+    "total_alpha": 21,
+    "en_lo": 16.3,
+    "en_hi": 62.3
+  },
+  "B": {
+    "c": [
+      0.2,
+      4.0
+    ],
+    "total_alpha": 21,
+    "en_lo": 13.7,
+    "en_hi": 64.0
+  },
+  "C": {
+    "c": [
+      0.15,
+      5.0
+    ],
+    "total_alpha": 21,
+    "en_lo": 9.5,
+    "en_hi": 65.8
+  },
+  "D": {
+    "c": [
+      0.2,
+      4.0
+    ],
+    "total_alpha": 15,
+    "en_lo": 7.4,
+    "en_hi": 80.6
+  },
+  "density": {
+    "frac_above_half_pct": 87,
+    "mean_max_weight": 26,
+    "draws_above_50pct": 2
+  }
+}
